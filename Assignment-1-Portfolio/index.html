@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfolio | Gattupalli D S V Naga Sai Mani Deepika</title>
+
+  <meta name="description"
+    content="Portfolio of Gattupalli D S V Naga Sai Mani Deepika, Full Stack Developer specializing in MERN Stack and Python." />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    :root {
+      --primary: #0d6efd;
+      --secondary: #f4f4f4;
+      --white: #ffffff;
+      --dark: #222;
+      --gray: #666;
+    }
+
+    body {
+      background: var(--secondary);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    nav {
+      width: 100%;
+      background: var(--white);
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: var(--primary);
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--primary);
+    }
+
+    .resume-btn {
+      background: var(--primary);
+      color: white !important;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 0;
+    }
+
+    .profile {
+      background: var(--white);
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      margin-bottom: 40px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .profile-info h1 {
+      font-size: 36px;
+      color: var(--primary);
+    }
+
+    .profile-info p {
+      font-size: 20px;
+      margin-top: 10px;
+      color: var(--gray);
+    }
+
+    .contact-highlights {
+      margin-top: 15px;
+      font-size: 15px;
+      color: var(--gray);
+    }
+
+    section {
+      background: var(--white);
+      margin-bottom: 30px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    section h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    .education-grid,
+    .skills-grid,
+    .projects-list,
+    .experience-list {
+      display: grid;
+      gap: 20px;
+    }
+
+    .edu-card,
+    .skill-category,
+    .project-card,
+    .experience-item {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 10px;
+      border-left: 5px solid var(--primary);
+    }
+
+    .edu-card h3,
+    .project-card strong,
+    .experience-item h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .skill-list span {
+      background: #e8f0fe;
+      color: var(--primary);
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    .project-links {
+      margin-top: 15px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .btn-solid {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-outline {
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 50px 10%;
+      margin-top: 40px;
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-item {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .contact-item i {
+      color: var(--primary);
+      font-size: 22px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input,
+    form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .social-links {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .social-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+    }
+
+    #thank-you {
+      text-align: center;
+      padding: 40px;
+      background: white;
+    }
+
+    @media(max-width:768px) {
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-info h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <div class="logo">Portfolio</div>
+
+    <ul>
+
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+
+      <li>
+        <a href="#" class="resume-btn">
+          <i class="fas fa-download"></i>
+          Resume
+        </a>
+      </li>
+
+    </ul>
+
+  </nav>
+
+  <div class="container">
+
+    <!-- Profile -->
+
+    <section class="profile">
+
+      <div class="profile-info">
+
+        <h1>Gattupalli D S V Naga Sai Mani Deepika</h1>
+
+        <p>Full Stack Developer | Python Developer</p>
+
+        <div class="contact-highlights">
+
+          <span>
+            <i class="fas fa-map-marker-alt"></i>
+            Chirala, Andhra Pradesh
+          </span>
+
+          |
+
+          <span>
+            <i class="fas fa-envelope"></i>
+            gdsvnsmanideepika@gmail.com
+          </span>
+
+          |
+
+          <span>
+            <i class="fas fa-phone"></i>
+            9705204776
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+
+      <h2>Career Objective</h2>
+
+      <p>
+        Aspiring Full Stack Developer with expertise in Python,
+        Flask, and MERN stack. Strong in problem-solving,
+        API development, and building scalable applications.
+        Seeking an opportunity to contribute to impactful software
+        solutions and grow as a developer.
+      </p>
+
+    </section>
+
+    <!-- Education -->
+
+    <section id="education">
+
+      <h2>Education</h2>
+
+      <div class="education-grid">
+
+        <div class="edu-card">
+
+          <h3>B.Tech in Computer Science and Engineering</h3>
+
+          <p>
+            St. Ann’s College of Engineering & Technology, Chirala
+          </p>
+
+          <p>2023 – 2027 | CGPA: 8.96</p>
+
+        </div>
+
+        <div class="edu-card">
+
+          <h3>Intermediate (MPC)</h3>
+
+          <p>
+            Sri Gowthami Girls Junior College, Chirala
+          </p>
+
+          <p>2021 – 2023 | Percentage: 98%</p>
+
+        </div>
+
+        <div class="edu-card">
+
+          <h3>SSC</h3>
+
+          <p>
+            K.G.M. Girls High School, Chirala
+          </p>
+
+          <p>2020 – 2021 | Percentage: 97%</p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category">
+
+          <h3>Programming Languages</h3>
+
+          <div class="skill-list">
+
+            <span>C</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>SQL</span>
+
+          </div>
+
+        </div>
+
+        <div class="skill-category">
+
+          <h3>Frontend</h3>
+
+          <div class="skill-list">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React.js</span>
+
+          </div>
+
+        </div>
+
+        <div class="skill-category">
+
+          <h3>Frameworks & Libraries</h3>
+
+          <div class="skill-list">
+
+            <span>Flask</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+
+          </div>
+
+        </div>
+
+        <div class="skill-category">
+
+          <h3>Databases & Tools</h3>
+
+          <div class="skill-list">
+
+            <span>MongoDB</span>
+            <span>MySQL</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Salesforce</span>
+            <span>AWS Basics</span>
+
+          </div>
+
+        </div>
+         <h3>Soft Skills</h3>
+
+          <div class="skill-list">
+
+            <span>Problem  Solving</span>
+            <span>Teamwork</span>   
+            <span>Communication</span>
+            <span>Adaptability</span>           
+            <span>Time Management</span>
+
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Experience -->
+
+    <section id="experience">
+
+      <h2>Experience</h2>
+
+      <div class="experience-list">
+
+        <div class="experience-item">
+
+          <h3>Full Stack Web Developer Intern</h3>
+
+          <p>
+            Smart Internz | May 2025 – July 2025
+          </p>
+
+          <ul>
+
+            <li>
+              Developed and optimized web components,
+              improving overall performance.
+            </li>
+
+            <li>
+              Increased page load speed by 20%.
+            </li>
+
+            <li>
+              Integrated APIs for dashboard functionality.
+            </li>
+
+            <li>
+              Performed unit and integration testing.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+      <h2>Projects</h2>
+
+      <div class="projects-list">
+
+        <div class="project-card">
+
+          <strong>Job Board Application</strong>
+
+          <ul>
+
+            <li>
+              Developed a job matching platform using
+              Flask, MongoDB Atlas, and AWS.
+            </li>
+
+            <li>
+              Designed recruiter and applicant interfaces.
+            </li>
+
+            <li>
+              Implemented RESTful APIs.
+            </li>
+
+            <li>
+              Applied modular architecture and testing.
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="project-card">
+
+          <strong>Flight Finder Web Application</strong>
+
+          <ul>
+
+            <li>
+              Built a flight search application with
+              dynamic filtering.
+            </li>
+
+            <li>
+              Enhanced usability and smooth interactions.
+            </li>
+
+            <li>
+              Ensured performance optimization.
+            </li>
+
+            <li>
+              Managed Git version control.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+
+  <footer id="contact">
+
+    <div class="footer-content">
+
+      <div>
+
+        <h2>Contact Me</h2>
+
+        <p>
+          Feel free to reach out for internships
+          and opportunities.
+        </p>
+
+        <div class="contact-item">
+
+          <i class="fas fa-envelope"></i>
+
+          <span>
+            gdsvnsmanideepika@gmail.com
+          </span>
+
+        </div>
+
+        <div class="contact-item">
+
+          <i class="fas fa-phone"></i>
+
+          <span>
+            +91 9705204776
+          </span>
+
+        </div>
+
+        <div class="contact-item">
+
+          <i class="fas fa-map-marker-alt"></i>
+
+          <span>
+            Chirala, Andhra Pradesh
+          </span>
+
+        </div>
+
+      </div>
+
+      <div>
+
+        <form>
+
+          <input type="text" placeholder="Your Name" required>
+
+          <input type="email" placeholder="Your Email" required>
+
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+
+          <button type="submit">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <div class="social-links">
+
+      <a href="https://github.com/dhathri11">
+        <i class="fab fa-github"></i>
+        GitHub
+      </a>
+
+      <a href="https://www.linkedin.com/in/manideepika1211/">
+        <i class="fab fa-linkedin"></i>
+        LinkedIn
+      </a>
+
+    </div>
+
+  </footer>
+
+  <div id="thank-you">
+
+    <h2>Thank You</h2>
+
+    <p>
+      Thanks for visiting my portfolio.
+    </p>
+
+  </div>
+
+</body>
+
+</html>
